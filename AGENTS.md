@@ -2,9 +2,8 @@
 
 ## What this is
 
-A news portal that curates, checks facts, keeps articles organized, and draws inspiration from them.
-
-Pre-code: no app, `package.json`, `src/`, or `docs/` exist yet — `README.md` is the only project context, and the stray `node_modules/` is an orphan from an abandoned scaffold, not evidence of a build.
+A news portal (pre-code; see `README.md`).
+Any local `node_modules/` is an orphan from an abandoned scaffold, not an active build.
 
 <!-- FLEET-CANON:BEGIN sha=870b9c6be9bd generated from ../fleet/FLEET.md by `npm run sync-canon` — do not edit inside this block; this repo's own rules go in docs/policies/local-rules.md -->
 ## Fleet constitution
